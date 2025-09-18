@@ -1,0 +1,29 @@
+1. Por que o comércio eletrônico está aumentando enormemente a necessidade de armazenamento de dados?
+De acordo com o texto, o comércio eletrônico aumenta a necessidade de armazenamento de dados porque as empresas têm um "imperativo de negócios" para analisar cada bit de informação que puderem extrair de seus gigantescos data warehouses. Clientes como a Charles Schwab e a Cisco, por exemplo, utilizam os sistemas de armazenamento para guardar dados de "milhões de dólares diários de transações de comércio eletrônico".
+
+2. Por que existe uma demanda intensa por armazenamento de dados em muitas empresas além das necessidades geradas pelo comércio eletrônico?
+O texto aponta que a demanda intensa por armazenamento de dados existe além do comércio eletrônico porque a internet como um todo gera uma grande quantidade de informações. O autor cita que "a cada clique de mouse on-line, um novo bit de dados é criado ou dados já armazenados são recuperados" de sites com "fotos ricas em dados, arquivos de som, clipes de vídeo e de músicas". Além disso, antes mesmo do auge do comércio eletrônico, grandes corporações como MCI WorldCom, Delta Air Lines e Visa International já possuíam uma intensa demanda de armazenamento para analisar seus dados e obter vantagem competitiva.
+
+3. Como as tecnologias de armazenamento de dados da EMC e de outras ajudam a aumentar o valor comercial dos recursos de dados de uma empresa?
+Conforme o documento, as tecnologias de armazenamento da EMC ajudam a aumentar o valor comercial dos dados de uma empresa através de seu software, que "coordena o rápido movimento de entrada e saída de dados de suas unidades de armazenamento". Esse software também executa tarefas importantes como a "reprodução de dados armazenados para outras máquinas EMC como backup e garantia de que os dados mais procurados estejam prontamente acessíveis". Essa capacidade de gerenciar e acessar dados de forma eficiente permite que as empresas analisem suas informações e transformem "a confusão corriqueira em pó na indústria do armazenamento em um agente estratégico chave da era da informação".
+
+_____________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+1. Quais são as vantagens e limitações de se utilizar software freeware ou de fonte aberta como o Linux?
+Com base no texto, as vantagens de utilizar um software de fonte aberta como o Linux são:
+    
+Custo: É apresentado como uma "alternativa gratuita", permitindo que empresas como a Burlington possam "poupar milhares de dólares em cada loja por não comprar um sistema operacional comercial". O custo de aquisição é muito baixo, como a versão da Red Hat por 50 dólares em CD-ROM, e espera-se que seja "mais barato em termos de suporte e manutenção do que o NT".
+
+Desempenho: O Linux é descrito como tendo "bom desempenho", sendo "rápido e robusto". A expectativa da empresa Jay Jacobs era obter um "desempenho de Unix" com o sistema.
+
+Confiabilidade e Execução: O texto cita "confiabilidade e rápida execução" como vantagens que atraem os usuários.
+
+2. Por que empresas como a Jay Jacobs e a Burlington estão optando pelo Linux em lugar do Unix ou Windows NT para administrar suas operações?
+De acordo com o documento, essas empresas estão optando pelo Linux pelos seguintes motivos:
+
+Jay Jacobs: O CEO da empresa, Bill Lawrence, escolheu o Linux com a perspectiva de obter um "desempenho de Unix, a um custo menor do que o do ambiente de suas lojas em Windows NT".
+
+Burlington Coat Factory: A empresa buscava uma grande economia de custos. Seus antigos servidores Unix custavam de 1,15 a 1,8 milhões de dólares, enquanto os novos servidores Linux custam de "algumas centenas de dólares a apenas alguns milhares de dólares". Além disso, o diretor executivo da empresa, Mike Prince, cita o bom desempenho do Linux, descrevendo-o como "rápido e robusto" e esperando que ele seja mais barato em termos de suporte e manutenção.
+
+3. O desenvolvimento do Linux demonstra uma mudança maior no desenvolvimento de software possibilitado pela Internet? Por quê?
+Sim, o texto indica que o desenvolvimento do Linux demonstra uma mudança maior. O motivo é que Linus Torvalds, em vez de desenvolver o sistema sozinho, "disponibilizou a todos os coders e hackers do mundo inteiro, seu programa" e utilizou as "contribuições de seus colegas" para aprimorá-lo. O documento descreve este modelo como "o desenvolvimento de software revisado por colegas", que "funciona admiravelmente bem no mundo atual da Internet" e envolve "milhares de programadores e tecnólogos extremamente complexos". Essa abordagem colaborativa e global foi possibilitada pela conectividade da Internet.
